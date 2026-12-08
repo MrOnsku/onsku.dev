@@ -29,6 +29,10 @@ const gallery = [
                         "subtext":"Stylized astronaut model made in Blender"
                     },
                     {
+                        "image":"/img/gallery/lowpolyisland.png",
+                        "subtext":"A low poly floating island made in Blender"
+                    },
+                    {
                         "image":"/img/gallery/claytobi.png",
                         "subtext":"Clay character made in Blender"
                     },
